@@ -7,7 +7,7 @@
 ## Sync files to S3 bucket
 
 ```
-aws s3 sync --profile serratus-web-admin dist/ s3://serratus.io/dist/
+aws s3 sync --profile serratus-web-admin dist/ s3://serratus.io/
 ```
 
 ## Links
