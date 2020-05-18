@@ -1,4 +1,4 @@
-## Configure s3 profile
+## Configure AWS profile
 
 1. Run `aws configure --profile serratus-web-admin`
 2. Input Access Key ID and Secret Access Key
@@ -9,3 +9,9 @@
 ```
 aws s3 sync --profile serratus-web-admin dist/ s3://serratus.io/dist/
 ```
+
+## Links
+
+- https://s3.console.aws.amazon.com/s3/buckets/serratus.io/?region=us-west-2
+- https://docs.aws.amazon.com/AmazonS3/latest/dev/EnableWebsiteHosting.html
+- https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/RoutingToS3Bucket.html
