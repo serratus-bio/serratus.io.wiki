@@ -4,9 +4,10 @@
 2. Input Access Key ID and Secret Access Key
 
 
-## Sync files to S3 bucket
+## Sync build files to S3 bucket
 
 ```
+npm run build
 aws s3 sync --profile serratus-web-admin dist/ s3://serratus.io/
 ```
 
