@@ -16,3 +16,4 @@ aws s3 sync --profile serratus-web-admin dist/ s3://serratus.io/
 - https://s3.console.aws.amazon.com/s3/buckets/serratus.io/?region=us-west-2
 - https://docs.aws.amazon.com/AmazonS3/latest/dev/EnableWebsiteHosting.html
 - https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/RoutingToS3Bucket.html
+- HTTPS: https://aws.amazon.com/premiumsupport/knowledge-center/cloudfront-serve-static-website/
