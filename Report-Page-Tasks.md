@@ -1,5 +1,8 @@
+Feature preview: https://feature-report-page-text.serratus.io/Data
+
 ## Features
 
+- [x] parameterize accession in URL (ex. https://feature-report-page-text.serratus.io/Data?accession=ERR2756788)
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
@@ -9,6 +12,7 @@
 
 - [ ] D3.js visualizations
 - [ ] search field: enter to submit
+- [ ] organize information (table format?)
 
 ## Development
 
