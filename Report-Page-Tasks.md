@@ -18,3 +18,9 @@ Feature preview: https://feature-report-page-text.serratus.io/Data
 
 - [ ] modularize React components (otherwise `Data.js` will grow very large)
 - [ ] search: use `setAccession` hook instead of redirect
+
+---
+
+7.7.2020 mockup by [@ababaian](https://github.com/ababaian)
+
+![Mockup](img/Serratus_report_page.png)
