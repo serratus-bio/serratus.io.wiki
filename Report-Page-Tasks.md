@@ -10,6 +10,7 @@ Feature preview: https://dev.serratus.io/Data
     - [x] split by family row
     - [x] color legend
     - [ ] expand family entries
+    - [ ] add score, pctid
 
 ## UI/UX
 
