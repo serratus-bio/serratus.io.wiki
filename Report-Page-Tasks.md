@@ -20,6 +20,7 @@ Feature preview: https://dev.serratus.io/Data
 ## Development
 
 - [ ] integrate D3 into React page
+    - might look different with `tailwind.css` styling - we can do something like `all: unset` (https://developer.mozilla.org/en-US/docs/Web/CSS/all)
 - [ ] search: use `setAccession` hook instead of redirect
     - low priority, as it works fine right now - just could be better optimized for React
 
