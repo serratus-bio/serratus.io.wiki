@@ -6,21 +6,21 @@ Feature preview: https://dev.serratus.io/Data
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
-- [ ] expand families to accessions
+- D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
+    - [x] split by family row
+    - [x] color legend
+    - [ ] expand family entries
 
 ## UI/UX
 
-- [ ] D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
-    - [x] split by family row
-    - [ ] color legend
-    - [ ] expand family entries
 - [ ] search field: enter to submit
 - [ ] organize information (table format?)
 
 ## Development
 
-- [ ] modularize React components (otherwise `Data.js` will grow very large)
+- [ ] integrate D3 into React page
 - [ ] search: use `setAccession` hook instead of redirect
+    - low priority, as it works fine right now - just could be better optimized for React
 
 ---
 
