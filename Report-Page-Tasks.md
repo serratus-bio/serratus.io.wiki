@@ -6,7 +6,7 @@ Feature preview: https://dev.serratus.io/Data
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
-- D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
+- [ ] D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
     - [x] split by family row
     - [x] color legend
     - [ ] expand family entries
