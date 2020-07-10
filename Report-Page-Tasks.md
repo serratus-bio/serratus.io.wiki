@@ -1,8 +1,8 @@
-Feature preview: https://feature-report-page-text.serratus.io/Data
+Feature preview: https://dev.serratus.io/Data
 
 ## Features
 
-- [x] parameterize accession in URL (ex. https://feature-report-page-text.serratus.io/Data?accession=ERR2756788)
+- [x] parameterize accession in URL (ex. https://dev.serratus.io/Data?accession=ERR2756788)
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
@@ -10,7 +10,10 @@ Feature preview: https://feature-report-page-text.serratus.io/Data
 
 ## UI/UX
 
-- [ ] D3.js visualizations
+- [ ] D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
+    - [x] split by family row
+    - [ ] color legend
+    - [ ] expand family entries
 - [ ] search field: enter to submit
 - [ ] organize information (table format?)
 
