@@ -9,8 +9,12 @@ Feature preview: https://dev.serratus.io/Data
 - [ ] D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
     - [x] split by family row
     - [x] color legend
-    - [ ] expand family entries
+    - [x] expand family entries
+    - [x] add external links (non-AMR)
+    - [ ] add external links (AMR)
     - [ ] add score, pctid
+    - [ ] add other summary metadata
+    - [ ] fix div placements
 
 ## UI/UX
 
