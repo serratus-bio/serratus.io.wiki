@@ -11,7 +11,7 @@ Feature preview: https://dev.serratus.io/Data
     - [x] color legend
     - [x] expand family entries
     - [x] add external links (non-AMR)
-    - [ ] add external links (AMR)
+    - [x] add external links (AMR)
     - [ ] add score, pctid
     - [ ] add other summary metadata
     - [ ] fix div placements
