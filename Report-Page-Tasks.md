@@ -16,6 +16,7 @@ Feature preview: https://dev.serratus.io/Data
     - [ ] add other summary metadata
     - [ ] fix div placements
 - [ ] search for set of Accessions given `family` (contingent on DB)
+- [ ] normalize by # aligned reads (`cvg * min(aln, 1000)`)
 
 ## UI/UX
 
