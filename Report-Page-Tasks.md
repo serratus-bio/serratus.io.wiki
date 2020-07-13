@@ -6,7 +6,7 @@ Feature preview: https://dev.serratus.io/Data
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
-- [ ] D3.js visualizations (preview: https://bl.ocks.org/victorlin/dddf963110ef2db578db010cd5b6243d)
+- [ ] D3.js visualizations (ex. https://dev.serratus.io/heatmap?accession=ERR2756788)
     - [x] split by family row
     - [x] color legend
     - [x] expand family entries
@@ -15,6 +15,7 @@ Feature preview: https://dev.serratus.io/Data
     - [ ] add score, pctid
     - [ ] add other summary metadata
     - [ ] fix div placements
+- [ ] search for set of Accessions given `family` (contingent on DB)
 
 ## UI/UX
 
