@@ -6,16 +6,14 @@ Feature preview: https://dev.serratus.io/Data
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
-- [ ] D3.js visualizations (ex. https://dev.serratus.io/heatmap?accession=ERR2756788)
+- [x] D3.js visualizations (ex. https://dev.serratus.io/heatmap?accession=ERR2756788)
     - [x] split by family row
     - [x] color legend
     - [x] expand family entries
     - [x] add external links (non-AMR)
     - [x] add external links (AMR)
-    - [ ] add score, pctid
-    - [ ] add other summary metadata
-    - [ ] fix div placements
-- [ ] search for set of Accessions given `family` (contingent on DB)
+    - [x] add score, pctid
+    - [x] add other summary metadata
 - [ ] normalize by # aligned reads (`cvg * min(aln, 1000)`)
 
 ## UI/UX
@@ -29,6 +27,10 @@ Feature preview: https://dev.serratus.io/Data
     - many methods: https://gist.github.com/alexcjohnson/a4b714eee8afd2123ee00cb5b3278a5f
 - [ ] search: use `setAccession` hook instead of redirect
     - low priority, as it works fine right now - just could be better optimized for React
+
+## D3
+
+- [ ] dynamically compute text width
 
 ---
 
