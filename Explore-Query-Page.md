@@ -7,11 +7,18 @@ Example website endpoints:
 - `/explore?family=Coronaviridae`
 - `/explore?accession=EU82727.1`
 
-Web page will simply show a list of SRA accession IDs with links to summary report pages. Example:
+Web page will show a simple table of SRA accession IDs with links to summary report pages. Example:
 
-- [ERR2756788](https://dev.serratus.io/data?accession=ERR2756788)
-- [SRR7287110](https://dev.serratus.io/data?accession=SRR7287110)
+---
+Results for query `family=Coronaviridae`:
 
+| SRA accession | Study Name                                                | Score |
+|---------------|-----------------------------------------------------------|-------|
+| [SRR7287110](https://dev.serratus.io/data?accession=SRR7287110)    | Felis catus Raw sequence reads                            | 100   |
+| [ERR2756788](https://dev.serratus.io/data?accession=ERR2756788)    | Metagenomics of viral communities of vampire bats in Peru | 84    |
+| ...           | ...                                                       | ...   |
+
+---
 We can start with top 10 results, then add pagination.
 
 ### Tasks
