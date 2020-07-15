@@ -1,25 +1,18 @@
-Feature preview: https://dev.serratus.io/Data
+Feature preview: https://dev.serratus.io/data
 
 ## Features
 
-- [x] parameterize accession in URL (ex. https://dev.serratus.io/Data?accession=ERR2756788)
+- [x] parameterize accession in URL (ex. https://dev.serratus.io/data?accession=ERR2756788)
 - [x] search field
 - [x] links to SRA, Trace, BAM
 - [x] basic family coverage heatmap
-- [x] D3.js visualizations (ex. https://dev.serratus.io/heatmap?accession=ERR2756788)
-    - [x] split by family row
-    - [x] color legend
-    - [x] expand family entries
-    - [x] add external links (non-AMR)
-    - [x] add external links (AMR)
-    - [x] add score, pctid
-    - [x] add other summary metadata
+- [x] D3.js visualizations
+- [ ] add option to download summary (`.summary`, `.json` ?)
 - [ ] normalize by # aligned reads (`cvg * min(aln, 1000)`)
 
 ## UI/UX
 
 - [ ] search field: enter to submit
-- [ ] organize information (table format?)
 
 ## Development
 
@@ -30,7 +23,17 @@ Feature preview: https://dev.serratus.io/Data
 
 ## D3
 
+- [x] split by family row
+- [x] color legend
+- [x] expand family entries
+- [x] add external links (non-AMR)
+- [x] add external links (AMR)
+- [x] add score, pctid
+- [x] add other summary metadata
 - [ ] dynamically compute text width
+- [ ] NCBI Taxonomy Browser -> "taxa"
+- [ ] add button to load more accessions
+- [ ] show name of accession entries
 
 ---
 
