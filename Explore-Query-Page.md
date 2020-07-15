@@ -48,6 +48,13 @@ LIMIT 10
 
 ## Feature 2: List Accessions by Family
 
+The point here is to list what accessions were included in the original search, grouped by their families. Each "GenBank" identifier in this page should link out to the "Accession" query above.
+
 - `/explore?family=Coronaviridae`
 
-TBD
+| GenBank Accession | Sequence Name |
+|-------------------|---------------|
+| EU82727.1         | Trinidad Bat  Alphacoronavirus |
+| MT31337.1         | Basement Rat  Betacoronavirus  |
+| NC_00184.2        | SARS-CoV-2 |
+
