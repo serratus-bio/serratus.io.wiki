@@ -42,7 +42,7 @@ LIMIT 10
 
 2. Add database endpoints for above queries with same parameter. Example:
     ```cs
-    Task<ActionResult<Run>> GetRuns(string family)
+    Task<ActionResult<Run>> GetRuns(string accession)
     ```
 3. Call database endpoint from webpage and render results.
 
