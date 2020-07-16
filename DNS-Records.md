@@ -1,0 +1,3 @@
+- AWS Amplify (us-east-1): _7da906d9c548ccda8654644459bbf999    CNAME    _7039920813f8a2fd442e57ef58375af9.jfrzftwwjs.acm-validations.aws.
+- S3 static hosting: ?
+- Flask EB backend: ?
