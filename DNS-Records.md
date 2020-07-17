@@ -5,6 +5,8 @@ CNAME
 - _e7106b6faa8ac62481a70e9ee793d0c2:
     - *.serratus.io (us-west-2)
         - api.serratus.io: Flask EB backend LB (us-west-2)
+    - *.serratus.io (us-east-1)
+        - db.serratus.io: EF Core EB backend LB (us-east-1)
     - serratus.io (us-east-1)
         - cloudfront (d38jm09e32ytek.cloudfront.net)
 - _4ea393532641bb16da91949358875a14:  www.serratus.io (us-east-1)
