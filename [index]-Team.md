@@ -21,8 +21,6 @@ Serratus is an Open-Science project. Our aim is to create a 100% reproducible st
 - Dan Lohr, Unaffiliated. danlohra AT gmail DOT com. @lohrd
 - Gherman Novakovsky. University of British Columbia. gnovakovsky AT cmmt DOT ubc DOT ca. @fransilvion
 
-### Project Team
-
 ### Special Thanks to
 - Nicole Pereyaslavsky. University of British Columbia.
 - The many contributors along the way who helped get this project going.
