@@ -2,7 +2,6 @@
 
 - [[Navigation|[index]-Navigation]]
 - [[Home|[index]-Home]]
-- [[Mission|[index]-Mission]]
 - [[Technology|[index]-Technology]]
 - [[Explore|[index]-Explore]]
 - [[Query|[index]-Query]]
