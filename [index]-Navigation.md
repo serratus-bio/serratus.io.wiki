@@ -5,8 +5,7 @@ Left:
 Right:
 
 - [[Home|[index]-Home]]
-- [[Mission|[index]-Mission]]
-- [[Technology|[index]-Technology]]
+- [[About|[index]-About]]
 - [[Explore|[index]-Explore]]
-- [[Query|[index]-Query]]
+- [[Search|[index]-Query]]
 - [GitHub](https://github.com/ababaian/serratus)

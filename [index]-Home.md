@@ -2,6 +2,6 @@ https://serratus.io/
 
 # Welcome to Serratus
 
-An open source, ultra-deep search for Novel Coronaviruses.
+An open-science viral discovery platform
 
 [[Explore Data|[index]-Query]]
