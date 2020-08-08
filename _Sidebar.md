@@ -2,9 +2,9 @@
 
 - [[Navigation|[index]-Navigation]]
 - [[Home|[index]-Home]]
-- [[Technology|[index]-Technology]]
 - [[Explore|[index]-Explore]]
 - [[Query|[index]-Query]]
+- [[About|[index]-About]]
 - [[Team|[index]-Team]]
 
 **Reference**
