@@ -1,1 +1,2 @@
-Welcome to the serratus.io wiki!
+- [[Deployment]]
+- [[DNS Records]]
