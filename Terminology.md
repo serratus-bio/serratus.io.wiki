@@ -8,7 +8,7 @@ https://serratus.io/query?family=Coronaviridae
 
 ### SRA Run
 
-The Sequence Read Archive is a public bioinformatics database that contains raw DNA sequencing data from most open access studies.
+The Sequence Read Archive (SRA) is a public bioinformatics database that contains raw DNA sequencing data from most open access studies.
 
 There are four publicly accessioned hierarchical levels of SRA entities, along with possible prefixes:
 
