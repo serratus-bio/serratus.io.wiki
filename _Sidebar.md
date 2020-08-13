@@ -1,16 +1,13 @@
-**Site Index**
-
-- [[Navigation|[index]-Navigation]]
-- [[Home|[index]-Home]]
-- [[Explore|[index]-Explore]]
-- [[Query|[index]-Query]]
-- [[About|[index]-About]]
-- [[Team|[index]-Team]]
-
 **Reference**
 
+- [[Terminology]]
+- [[Source]]
 - [[Deployment]]
-- [[DNS Records]]
+
+**Records**
+
+- [[DNS | DNS Records]]
+- [[Analytics]]
 
 **Stale**
 
