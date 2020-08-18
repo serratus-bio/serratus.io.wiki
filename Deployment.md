@@ -36,7 +36,7 @@ New changes in linked branches will automatically trigger Amplify builds.
 ### Amplify config
 
 - Redirect
-    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf)$).)*$/>` : `/index.html` : 200 (Rewrite)
+    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf|conf|json)$).)*$/>` : `/index.html` : 200 (Rewrite)
 
 ### Caveats
 
@@ -45,5 +45,13 @@ New changes in linked branches will automatically trigger Amplify builds.
 
 ## Resources
 
+PR merging:
+
 - https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges
 - https://github.community/t/squash-and-merge-as-default-pull-request-merge-option/1031/7
+
+Amplify Redirect:
+
+- https://docs.aws.amazon.com/amplify/latest/userguide/redirects.html
+- https://github.com/aws-amplify/amplify-console/issues/97
+- https://github.com/aws-amplify/amplify-console/issues/59#issuecomment-632988536
