@@ -4,11 +4,11 @@ This is the naming convention used across the web interfaces:
 |-------------------|-----------|------------------------------------------------|
 | SRA run accession | `run`     | https://serratus.io/query?run=ERR2756788       |
 | GenBank accession | `genbank` | https://serratus.io/query?genbank=EU769558.1   |
-| Viral family      | `family`  | https://serratus.io/query?family=Coronaviridae |
+| Viral family name | `family`  | https://serratus.io/query?family=Coronaviridae |
 
 Due to the biological nature of this project, there is some terminology that is unfamiliar to the average developer:
 
-### Family
+### Viral Family Name
 
 Family is a rank in the classification of organisms (taxonomy). Viral families (e.g. [Coronaviridae](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?name=Coronaviridae)) are of particular interest for Serratus. This is the highest level that our data starts at.
 
