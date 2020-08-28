@@ -9,6 +9,10 @@
 - [[DNS | DNS Records]]
 - [[Analytics]]
 
+**Work in Progress**
+
+- [[Ideas]]
+
 **Stale**
 
 - [[Explore Query Page]]
