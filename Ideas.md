@@ -22,6 +22,6 @@ To better convey the full scope and sub-projects of Serratus, we can:
     - This should be done after the Query page refactoring. Otherwise, merging the two pages will be ugly.
     - This means all query routes will be `/explorer` (e.g. `https://serratus.io/explorer?run=ERR2756788`)
 
-Navigation bar would look like this:
+Here is a preview of this idea:
 
-![idea-serratus-explorer-navigation](img/idea-serratus-explorer-navigation.png)
+![idea-serratus-explorer-preview](img/idea-serratus-explorer-preview.png)
