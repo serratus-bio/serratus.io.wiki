@@ -2,17 +2,18 @@
 
 ### Motivation
 
-Serratus encompasses:
+The `Serratus Range` encompasses:
 
-1. SRA search tool/architecture
-2. postgresql database
-3. website search tool (currently Explore + Query)
-4. Tantalus R package
+1. `Serratus`: SRA search tool/architecture
+2. `lovelywater` : Data-lake of viral alignment and summary data
+3. `Pelion` : (tentative name) postgresql database
+4. `Serratus Explorer`: website search tool (currently Explore + Query)
+5. `Tantalus` : R Interface 
 
 To better convey the full scope and sub-projects of Serratus, we can:
 
 1. brand the website as a front-facing overview which also serves a data exploration tool ("Serratus Explorer")
-2. on the website, add text referencing the other sub-projects
+2. on the website, add a diagram overview showing the relationship between sub-projects
 
 ### Action Items
 
