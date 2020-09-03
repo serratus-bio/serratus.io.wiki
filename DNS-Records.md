@@ -7,11 +7,11 @@ CNAME
         - api.serratus.io: Flask EB backend LB (us-west-2)
     - *.serratus.io (us-east-1)
         - db.serratus.io: EF Core EB backend LB (us-east-1)
-    - serratus.io (us-east-1)
-        - cloudfront (d38jm09e32ytek.cloudfront.net)
-- _4ea393532641bb16da91949358875a14:  www.serratus.io (us-east-1)
-    - cloudfront (d38jm09e32ytek.cloudfront.net)
+    - ~serratus.io (us-east-1)~
+        - ~cloudfront (d38jm09e32ytek.cloudfront.net)~
+- ~_4ea393532641bb16da91949358875a14:  www.serratus.io (us-east-1)~
+    - ~cloudfront (d38jm09e32ytek.cloudfront.net)~
 A
 
-- www.serratus.io -> s3-website-us-west-2.amazonaws.com (S3 static hosting)
-- serratus.io -> d38jm09e32ytek.cloudfront.net (S3 static hosting)
+- serratus.io -> d1ztnzy8uscn9q.cloudfront.net (AWS Amplify internal CloudFront)
+- ~www.serratus.io -> s3-website-us-west-2.amazonaws.com (S3 static hosting)~
