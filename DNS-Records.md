@@ -11,6 +11,7 @@ CNAME
         - ~cloudfront (d38jm09e32ytek.cloudfront.net)~
 - ~_4ea393532641bb16da91949358875a14:  www.serratus.io (us-east-1)~
     - ~cloudfront (d38jm09e32ytek.cloudfront.net)~
+
 A
 
 - serratus.io -> d1ztnzy8uscn9q.cloudfront.net (AWS Amplify internal CloudFront)
