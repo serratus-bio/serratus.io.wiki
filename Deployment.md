@@ -1,16 +1,6 @@
 ## Git
 
-`dev` is the main working branch which all pull requests should point to.
-
-`prod` is always identical to or behind `dev`. It should only be fast-forwarded.
-
-## Deployment
-
-[for repository owners] Deployment process from `dev` to `prod`:
-
-1. Go to the **Settings** tab, scroll down to **Merge button**, and enable **Allow merge commits**.
-2. Create a Pull Request for `prod <- dev` and complete it with the **Create a merge commit** option. This will update `prod` with new commits to `dev` and an additional merge commit.
-3. Go back to **Settings** and disable **Allow merge commits**.
+`main` is the live branch which all pull requests should point to.
 
 ## Amplify
 
@@ -20,8 +10,7 @@ All deployments are done via AWS Amplify, which is a service that links branches
 
 Linked branches:
 
-- `dev` -> https://dev.serratus.io/
-- `prod` -> https://serratus.io/
+- `main` -> https://serratus.io/, https://dev.serratus.io/
 
 Branches starting with `feature/` and `fix/` will automatically be linked to Amplify, but a subdomain will have to be manually linked (see below).
 
@@ -36,7 +25,7 @@ New changes in linked branches will automatically trigger Amplify builds.
 ### Amplify config
 
 - Redirect
-    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf|conf|json)$).)*$/>` : `/index.html` : 200 (Rewrite)
+    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf|conf|json|tsv)$).)*$/>` : `/index.html` : 200 (Rewrite)
 
 ### Caveats
 
