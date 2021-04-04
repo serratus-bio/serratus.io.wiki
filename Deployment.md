@@ -25,7 +25,7 @@ New changes in linked branches will automatically trigger Amplify builds.
 ### Amplify config
 
 - Redirect
-    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf|conf|json|tsv)$).)*$/>` : `/index.html` : 200 (Rewrite)
+    - `</^((?!\.(css|gif|ico|jpg|js|png|txt|svg|woff|ttf|conf|json|tsv|map)$).)*$/>` : `/index.html` : 200 (Rewrite)
 
 ### Caveats
 
