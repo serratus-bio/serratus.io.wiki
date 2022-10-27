@@ -1,6 +1,6 @@
 ## Git
 
-`main` is the live branch which all pull requests should point to.
+`main` is the default branch which all pull requests should point to.
 
 ## Amplify
 
@@ -12,7 +12,7 @@ Linked branches:
 
 - `main` -> https://serratus.io/, https://dev.serratus.io/
 
-Branches starting with `feature/` and `fix/` will automatically be linked to Amplify, but a subdomain will have to be manually linked (see below).
+All other branches will automatically be linked to Amplify, but a subdomain will have to be manually linked (see below).
 
 New changes in linked branches will automatically trigger Amplify builds.
 
