@@ -5,7 +5,7 @@
 The `Serratus Range` encompasses:
 
 1. `Serratus`: SRA search tool/architecture
-2. `lovelywater` : Data-lake of viral alignment and summary data
+2. `lovelywater2` : Data-lake of viral alignment and summary data
 3. `Pelion` : (tentative name) postgresql database
 4. `Serratus Explorer`: website search tool (currently Explore + Query)
 5. `Tantalus` : R Interface 
